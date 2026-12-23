@@ -4,7 +4,7 @@
 [![Português (BR)](https://img.shields.io/badge/Portugu%C3%AAs_(BR)-009739?style=for-the-badge)](README.pt-BR.md)
 [![Español](https://img.shields.io/badge/Espa%C3%B1ol-AA151B?style=for-the-badge)](README.es.md)
 
-Script para fazer alterações básicas na carreira do RLS Career Overhaul
+Script para fazer alterações básicas na carreira do RLS Career Overhaul.
 
 ## Como usar
 
